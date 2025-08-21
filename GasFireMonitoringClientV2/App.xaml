@@ -1,0 +1,34 @@
+﻿<Application x:Class="GasFireMonitoringClientV2.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:GasFireMonitoringClientV2">
+
+    <!-- Application Resources (Styles and Colors) -->
+    <Application.Resources>
+
+        <!-- ATS Group Brand Colors -->
+        <SolidColorBrush x:Key="ATSRedBrush" Color="#B11116"/>
+        <SolidColorBrush x:Key="ATSLightGrayBrush" Color="#F5F5F5"/>
+        <SolidColorBrush x:Key="ATSDarkGrayBrush" Color="#333333"/>
+        <SolidColorBrush x:Key="ATSWhiteBrush" Color="#FFFFFF"/>
+
+        <!-- Status Colors for Sensors -->
+        <SolidColorBrush x:Key="NormalStatusBrush" Color="#4CAF50"/>
+        <SolidColorBrush x:Key="WarningStatusBrush" Color="#FF9800"/>
+        <SolidColorBrush x:Key="AlarmStatusBrush" Color="#F44336"/>
+        <SolidColorBrush x:Key="OfflineStatusBrush" Color="#9E9E9E"/>
+
+        <!-- Basic Button Style -->
+        <Style x:Key="ATSButton" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource ATSRedBrush}"/>
+            <Setter Property="Foreground" Value="{StaticResource ATSWhiteBrush}"/>
+            <Setter Property="Padding" Value="12,6"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+
+    </Application.Resources>
+
+</Application>
